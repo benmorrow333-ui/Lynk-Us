@@ -12,10 +12,10 @@
 /* VOICE occasion: a confident small agency, plain-spoken, a little elegant
    IDEA the brand's own Instagram posts: deep indigo field, white Didone LL, a sweeping white arc and dots
    PICTURE a white arc linking a business to its audience, dots riding along it to a lead counter
-   COLOUR indigo night #100A26 dominant, paper white support, lilac #BDB6FF accent; light lilac paper band for results
+   COLOUR indigo night #0A1630 dominant, paper white support, lilac #A9C4FF accent; light lilac paper band for results
    TYPE Bodoni Moda display (the LL mark) + League Spartan for short statements + Inter text
    LAYOUT laptop: headline in the arc's quiet corner with the arc bleeding off right and bottom; phone: headline, arc, buttons */
-:root{color-scheme:dark;--bg:#100A26;--bg2:#1A1338;--ink:#F6F4FC;--soft:#BEB8D9;--acc:#BDB6FF;--paper:#F3F1FA;--pink:#100A26;--line:rgba(246,244,252,.16)}
+:root{color-scheme:dark;--bg:#0A1630;--bg2:#13223F;--ink:#F4F6FB;--soft:#B3BFD6;--acc:#A9C4FF;--paper:#F1F4F9;--pink:#0A1630;--line:rgba(246,244,252,.16)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -39,7 +39,7 @@ nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,t
 nav .wrap{display:flex;align-items:center;gap:24px;flex-wrap:wrap;min-height:68px;padding:0 max(5vw,16px)}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600}
 .mark{width:27px;height:30px;color:var(--ink);flex:none}
-.stat-card{display:inline-block;margin-top:36px;background:#1A1338;border:1px solid rgba(189,182,255,.5);border-radius:16px;padding:16px 22px;max-width:calc(100% - 16px)}
+.stat-card{display:inline-block;margin-top:36px;background:#13223F;border:1px solid rgba(169,196,255,.5);border-radius:16px;padding:16px 22px;max-width:calc(100% - 16px)}
 .stat-card b{display:block;font-family:'Bodoni Moda',serif;font-size:clamp(22px,2.4vw,28px);line-height:1.15}
 .stat-card span{color:var(--soft);font-size:15px}
 nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap}
@@ -62,25 +62,25 @@ nav ul a:hover{color:var(--ink)}
 .intro2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end}
 /* results */
 .results{background:var(--paper);color:var(--pink)}
-.results .lead{color:#4A4366}
+.results .lead{color:#44526C}
 .case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);margin-top:36px}
 .tag{display:inline-block;font-size:14px;font-weight:600;background:var(--pink);color:var(--paper);border-radius:999px;padding:6px 14px;margin-bottom:20px}
 .figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px}
 .fig1{border-top:2px solid var(--pink);padding-top:14px}
 .fig1 b{display:block;font-family:'Bodoni Moda',serif;font-size:clamp(44px,5vw,64px);line-height:1;letter-spacing:-.02em;white-space:nowrap}
 .fig1 .neg{display:inline;font-family:Inter,sans-serif;font-weight:700;font-size:.78em;color:inherit;margin:0 .06em 0 0;position:relative;top:-.06em}
-.fig1 span{font-size:15px;color:#4A4366;display:block;margin-top:8px}
+.fig1 span{font-size:15px;color:#44526C;display:block;margin-top:8px}
 .chart{background:var(--pink);color:var(--ink);border-radius:20px;padding:clamp(22px,3vw,36px)}
 .chart h3{font-family:'Bodoni Moda',serif;font-size:clamp(24px,2.4vw,30px);font-weight:700;line-height:1.15;margin-bottom:6px}
 .chart .sub{color:var(--soft);font-size:15px;margin-bottom:22px}
 .rows{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px 14px;align-items:center}
 .rows .m{font-size:15px;color:var(--soft)}
-.rows .bar{height:26px;border-radius:0 6px 6px 0;background:#5B5480}
+.rows .bar{height:26px;border-radius:0 6px 6px 0;background:#4B5E85}
 .rows .bar.best{background:var(--acc)}
-.rows .bar.off{background:#3A3358}
+.rows .bar.off{background:#2A3A5A}
 .rows .v{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap;font-size:16px}
 .note{font-size:13px;color:var(--soft);margin:18px 0 0}
-.fine{font-size:13px;color:#5E5778;margin-top:28px}
+.fine{font-size:13px;color:#5A6782;margin-top:28px}
 /* process */
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:40px;counter-reset:s}
 .step{position:relative;padding-top:64px}
@@ -105,15 +105,67 @@ nav ul a:hover{color:var(--ink)}
 .facts b{display:block;font-size:18px;margin-bottom:4px}
 .facts span{color:var(--soft);font-size:16px}
 .casetitle{font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(24px,2.4vw,30px);line-height:1.1;margin:0 0 14px;padding-bottom:10px;border-bottom:3px solid var(--pink);display:inline-block}
+.casehead{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:14px}
+.casehead .casetitle{margin:0}
+.clogo{display:inline-flex;background:#0F0F0F;border-radius:12px;padding:10px 16px}
+.clogo img{display:block;width:142px;height:auto}
 .results .case{margin-top:0;align-items:center}
 .results h2{margin-top:4px}
 @media(max-width:900px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.who{grid-template-columns:minmax(0,1fr)}}
+.work{background:var(--bg2)}
+.projs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 40px;margin-top:40px}
+.frame{border-radius:14px;overflow:hidden;background:#0A1630;border:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.bar{display:flex;gap:7px;padding:11px 14px;background:#1C2D4F}
+.bar i{width:10px;height:10px;border-radius:50%;background:#4B5E85}
+.frame img{display:block;width:100%;height:auto}
+.thumbs{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.th{padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;background:none;cursor:pointer;width:84px;height:56px;opacity:.65}
+.th img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+.th:hover,.th.on{opacity:1;border-color:var(--acc)}
+.th:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.proj h3{font-family:'Bodoni Moda',serif;font-size:30px;font-weight:700;margin:22px 0 2px}
+.proj .kind{color:var(--acc);font-size:15px;font-weight:600;margin:0 0 8px}
+.proj p{color:var(--soft);font-size:16px}
+.proj.feat{grid-column:1/-1}
+@media(max-width:760px){.projs{grid-template-columns:minmax(0,1fr)}}
+.ads{margin-top:72px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px;align-items:center;border-top:1px solid var(--line);padding-top:48px}
+.adhead h3{font-family:'Bodoni Moda',serif;font-size:30px;font-weight:700;margin:0 0 8px}
+.adhead p{color:var(--soft);margin:0}
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.vid{display:block;text-decoration:none;color:var(--ink)}
+.vframe{position:relative;display:grid;place-items:center;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#13223F,#0A1630);border:1px solid var(--line)}
+.vframe .vthumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vframe .play{position:relative;width:72px;height:72px;transition:transform .2s;filter:drop-shadow(0 4px 12px rgba(0,0,0,.35))}
+.vframe .vmark{position:absolute;left:16px;top:14px;width:22px;height:25px;color:var(--acc)}
+.vid:hover .play{transform:scale(1.08)}
+.vid:focus-visible{outline:3px solid var(--acc);outline-offset:4px;border-radius:14px}
+.vtxt{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:12px}
+.vtxt b{font-size:17px}
+.vtxt small{color:var(--acc);font-size:14px;font-weight:600}
+@media(max-width:900px){.ads{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.vids{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.vframe .play{transition:none}}
+.imgads{align-items:center}
+.cctl{display:flex;align-items:center;gap:14px;margin-top:24px}
+.cbtn{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);background:none;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.cbtn:hover{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.cbtn:focus-visible,.car:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.cbtn:disabled{opacity:.35;cursor:default;background:none;color:var(--ink);border-color:var(--ink)}
+.ccount{font-variant-numeric:tabular-nums;color:var(--soft);min-width:3.5em;text-align:center}
+.car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;border-radius:14px;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:start}
+.sbox{--h:min(480px,62vw);height:var(--h);display:flex;align-items:center;justify-content:center;background:#0A1630;border:1px solid var(--line);border-radius:14px;padding:16px;overflow:hidden;box-sizing:border-box}
+.sbox img{display:block;max-width:100%;max-height:calc(var(--h) - 34px);width:auto;height:auto;object-fit:contain;border-radius:8px}
+.slide figcaption{margin-top:12px;font-size:15px;color:var(--soft)}
+.slide figcaption b{color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.car{scroll-behavior:auto}}
 /* contact */
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px)}
 form{display:grid;gap:16px;background:var(--bg2);border-radius:20px;padding:clamp(22px,3vw,36px)}
 label{display:grid;gap:6px;font-size:15px;font-weight:500}
-input,textarea,select{font:16px/1.4 Inter,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid #4A4370;border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
+input,textarea,select{font:16px/1.4 Inter,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid #33476B;border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
 textarea{min-height:110px;resize:vertical}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .done{display:none;background:var(--acc);color:var(--bg);border-radius:12px;padding:14px 16px;font-weight:500}
@@ -163,34 +215,34 @@ nav ul{display:none}
 <header class="band hero" id="top">
 <div class="wrap">
 <div class="hero-copy">
-<h1>You know who your customers are. I'll build the road to them.</h1>
-<p class="lead">I'm Ben, the marketer behind Lynk Us. I help businesses link to the customers they already know they want, through digital advertising, websites and branding.</p>
+<h1>You know who your customers are. We build the road to them.</h1>
+<p class="lead">Lynk Us helps businesses link to the customers they already know they want, through digital advertising, websites and branding.</p>
 <div class="acts">
 <a class="btn fill" href="#contact">Book a free ad audit</a>
-<a class="btn" href="#about">About me</a>
+<a class="btn" href="#about">About us</a>
 </div>
-<div class="stat-card"><b>Strategy to creative</b><span>one marketer, start to finish</span></div>
+<div class="stat-card"><b>Strategy to creative</b><span>all under one roof</span></div>
 
 </div>
 <div class="art" aria-hidden="true">
 <svg viewBox="0 0 600 560" preserveAspectRatio="xMidYMax slice">
 <defs>
-<linearGradient id="arcg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D9D4FF"/></linearGradient>
+<linearGradient id="arcg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D3E0FF"/></linearGradient>
 <path id="route" d="M40 560 C 80 300, 300 120, 600 110"/>
 </defs>
 <path d="M-40 560 C 10 260, 280 40, 640 30 L640 190 C 380 196, 170 360, 120 560 Z" fill="url(#arcg)"/>
-<path d="M120 560 C 170 360, 380 196, 640 190" fill="none" stroke="#100A26" stroke-opacity=".12" stroke-width="18"/>
+<path d="M120 560 C 170 360, 380 196, 640 190" fill="none" stroke="#0A1630" stroke-opacity=".12" stroke-width="18"/>
 <g fill="#FFFFFF">
 <circle cx="250" cy="420" r="46"/>
 <circle cx="330" cy="330" r="20"/>
 <circle cx="408" cy="286" r="11"/>
-<circle cx="470" cy="300" r="7" fill="#BDB6FF"/>
-<circle cx="520" cy="262" r="5" fill="#BDB6FF"/>
-<circle cx="560" cy="282" r="4" fill="#BDB6FF"/>
+<circle cx="470" cy="300" r="7" fill="#A9C4FF"/>
+<circle cx="520" cy="262" r="5" fill="#A9C4FF"/>
+<circle cx="560" cy="282" r="4" fill="#A9C4FF"/>
 </g>
-<circle cx="250" cy="420" r="46" fill="none" stroke="#BDB6FF" stroke-width="2" stroke-dasharray="4 8"/>
-<g class="runner"><circle r="9" fill="#BDB6FF"><animateMotion dur="5s" repeatCount="indefinite" rotate="auto"><mpath href="#route"/></animateMotion></circle></g>
-<use href="#ll" x="230" y="397" width="40" height="45" style="color:#100A26"/>
+<circle cx="250" cy="420" r="46" fill="none" stroke="#A9C4FF" stroke-width="2" stroke-dasharray="4 8"/>
+<g class="runner"><circle r="9" fill="#A9C4FF"><animateMotion dur="5s" repeatCount="indefinite" rotate="auto"><mpath href="#route"/></animateMotion></circle></g>
+<use href="#ll" x="230" y="397" width="40" height="45" style="color:#0A1630"/>
 </svg>
 </div>
 </div>
@@ -201,9 +253,9 @@ nav ul{display:none}
 <div class="who">
 <img class="photo" src="assets/ben.jpg" alt="Ben, founder of Lynk Us" width="400" height="400">
 <div>
-<h2>Hi, I'm Ben</h2>
-<p class="lead">I'm a marketer from Saskatchewan who likes the whole job: figuring out who a business should be talking to, making the ads, running the campaigns and making sure the leads actually get followed up.</p>
-<p class="lead">By day I manage the marketing for a manufacturer that sells on four continents. Through Lynk Us I work with a small number of businesses directly, so you get the same person from first call to final report.</p>
+<h2>Meet our founder, Ben</h2>
+<p class="lead">Ben started Lynk Us in Saskatchewan to give businesses the whole job in one place: figuring out who they should be talking to, making the ads, running the campaigns and making sure the leads actually get followed up.</p>
+<p class="lead">He also leads marketing for a manufacturer that sells on four continents, and brings that experience to every Lynk Us client. We keep our client list focused, so every account gets real attention from first call to final report.</p>
 </div>
 </div>
 <div class="facts">
@@ -219,38 +271,38 @@ nav ul{display:none}
 <section class="band" id="services">
 <div class="wrap">
 <div class="intro2">
-<h2>What I can do for your business</h2>
-<p class="lead">No account-manager layer and no long contracts. You work directly with me, the person setting up your campaigns, making your ads and watching your numbers every week.</p>
+<h2>What we can do for your business</h2>
+<p class="lead">No account-manager runaround and no long contracts. You talk directly with the people setting up your campaigns, making your ads and watching your numbers every week.</p>
 </div>
 <div class="grid4">
 <div class="svc">
-<svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#BDB6FF" stroke-width="2.5" aria-hidden="true"><circle cx="22" cy="22" r="18"/><circle cx="22" cy="22" r="10"/><circle cx="22" cy="22" r="3" fill="#BDB6FF"/></svg>
+<svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#A9C4FF" stroke-width="2.5" aria-hidden="true"><circle cx="22" cy="22" r="18"/><circle cx="22" cy="22" r="10"/><circle cx="22" cy="22" r="3" fill="#A9C4FF"/></svg>
 <h3>Paid digital advertising</h3>
 <p>Campaigns across the digital platforms your customers use, aimed at the exact people you want, with budgets moved to what's working.</p>
 </div>
 <div class="svc">
-<svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#BDB6FF" stroke-width="2.5" aria-hidden="true"><rect x="4" y="8" width="36" height="28" rx="5"/><path d="M18 16 L28 22 L18 28 Z" fill="#BDB6FF"/></svg>
+<svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#A9C4FF" stroke-width="2.5" aria-hidden="true"><rect x="4" y="8" width="36" height="28" rx="5"/><path d="M18 16 L28 22 L18 28 Z" fill="#A9C4FF"/></svg>
 <h3>Creative and content</h3>
 <p>Ads, video, photography and social posts that look like your brand and give people a reason to stop scrolling.</p>
 </div>
 <div class="svc">
-<svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#BDB6FF" stroke-width="2.5" aria-hidden="true"><rect x="4" y="9" width="36" height="26" rx="4"/><path d="M5 11l17 12 17-12"/></svg>
+<svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#A9C4FF" stroke-width="2.5" aria-hidden="true"><rect x="4" y="9" width="36" height="26" rx="4"/><path d="M5 11l17 12 17-12"/></svg>
 <h3>Email and CRM</h3>
 <p>CRM set-up, email campaigns and follow-up sequences so interest turns into booked customers.</p>
 </div>
 <div class="svc">
-<svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#BDB6FF" stroke-width="2.5" aria-hidden="true"><path d="M6 38 L18 22 L26 30 L38 10"/><path d="M30 10h8v8"/></svg>
+<svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#A9C4FF" stroke-width="2.5" aria-hidden="true"><path d="M6 38 L18 22 L26 30 L38 10"/><path d="M30 10h8v8"/></svg>
 <h3>Strategy and launches</h3>
 <p>A clear plan for a new product, a new city or a new season, with the channels and budget to match.</p>
 </div>
 <div class="svc">
-<svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#BDB6FF" stroke-width="2.5" aria-hidden="true"><rect x="4" y="7" width="36" height="30" rx="4"/><path d="M4 15h36"/><circle cx="9" cy="11" r="1.2" fill="#BDB6FF" stroke="none"/><circle cx="13" cy="11" r="1.2" fill="#BDB6FF" stroke="none"/><path d="M11 22h14M11 28h22"/></svg>
+<svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#A9C4FF" stroke-width="2.5" aria-hidden="true"><rect x="4" y="7" width="36" height="30" rx="4"/><path d="M4 15h36"/><circle cx="9" cy="11" r="1.2" fill="#A9C4FF" stroke="none"/><circle cx="13" cy="11" r="1.2" fill="#A9C4FF" stroke="none"/><path d="M11 22h14M11 28h22"/></svg>
 <h3>Websites</h3>
 <p>Fast, good-looking websites and landing pages built to turn the traffic from your ads into enquiries.</p>
 <a class="btn port" href="#contact" data-port="website">Request portfolio</a>
 </div>
 <div class="svc">
-<svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#BDB6FF" stroke-width="2.5" aria-hidden="true"><path d="M22 4 L34 18 L22 40 L10 18 Z"/><path d="M22 4 V26"/><circle cx="22" cy="28" r="3" fill="#BDB6FF"/></svg>
+<svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#A9C4FF" stroke-width="2.5" aria-hidden="true"><path d="M22 4 L34 18 L22 40 L10 18 Z"/><path d="M22 4 V26"/><circle cx="22" cy="28" r="3" fill="#A9C4FF"/></svg>
 <h3>Graphic design and branding</h3>
 <p>Full brand packages, from logo and colours to type, templates and print, so everything looks like one business.</p>
 <a class="btn port" href="#contact" data-port="graphic design and branding">Request portfolio</a>
@@ -259,12 +311,60 @@ nav ul{display:none}
 </div>
 </section>
 
-<section class="band results" id="work">
+<section class="band work" id="work">
+<div class="wrap">
+<div class="intro2">
+<h2>Selected work</h2>
+<p class="lead">A few of the websites we've designed and built, from farm equipment to travel to home improvement.</p>
+</div>
+<div class="projs">
+<article class="proj feat">
+<div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img id="p0" src="work/redekop-1.jpg" alt="Redekop: Combine configurator page" loading="lazy"></div>
+<div class="thumbs"><button type="button" class="th on" data-p="p0" data-src="work/redekop-1.jpg" data-alt="Redekop: Combine configurator page" aria-label="Show Combine configurator page"><img src="work/redekop-1.jpg" alt="" loading="lazy"></button><button type="button" class="th" data-p="p0" data-src="work/redekop-2.jpg" data-alt="Redekop: Blade kits product page" aria-label="Show Blade kits product page"><img src="work/redekop-2.jpg" alt="" loading="lazy"></button><button type="button" class="th" data-p="p0" data-src="work/redekop-3.jpg" data-alt="Redekop: Blade power-loss infographic" aria-label="Show Blade power-loss infographic"><img src="work/redekop-3.jpg" alt="" loading="lazy"></button><button type="button" class="th" data-p="p0" data-src="work/kas-1.jpg" data-alt="Redekop: KAS Pre-Cleaner product catalogue" aria-label="Show KAS Pre-Cleaner product catalogue"><img src="work/kas-1.jpg" alt="" loading="lazy"></button></div>
+<h3>Redekop</h3>
+<p class="kind">Agricultural equipment manufacturer</p>
+<p>Website, product pages, a build-your-own configurator and the KAS Pre-Cleaner product catalogue for a combine attachment maker.</p>
+</article>
+<article class="proj">
+<div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img id="p2" src="work/sailsfly-1.jpg" alt="Sailsfly: Home page" loading="lazy"></div>
+<div class="thumbs"><button type="button" class="th on" data-p="p2" data-src="work/sailsfly-1.jpg" data-alt="Sailsfly: Home page" aria-label="Show Home page"><img src="work/sailsfly-1.jpg" alt="" loading="lazy"></button><button type="button" class="th" data-p="p2" data-src="work/sailsfly-2.jpg" data-alt="Sailsfly: Bus options page" aria-label="Show Bus options page"><img src="work/sailsfly-2.jpg" alt="" loading="lazy"></button><button type="button" class="th" data-p="p2" data-src="work/sailsfly-3.jpg" data-alt="Sailsfly: Motorbike rentals page" aria-label="Show Motorbike rentals page"><img src="work/sailsfly-3.jpg" alt="" loading="lazy"></button><button type="button" class="th" data-p="p2" data-src="work/sailsfly-4.jpg" data-alt="Sailsfly: Places in Hà Giang page" aria-label="Show Places in Hà Giang page"><img src="work/sailsfly-4.jpg" alt="" loading="lazy"></button></div>
+<h3>Sailsfly</h3>
+<p class="kind">Travel company, Hà Giang, Vietnam</p>
+<p>A trip-planning site for northern Vietnam, with tours, buses and motorbike rentals.</p>
+</article>
+<article class="proj">
+<div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img id="p3" src="work/kapkrete-1.jpg" alt="KapKrete: Home page" loading="lazy"></div>
+<div class="thumbs"><button type="button" class="th on" data-p="p3" data-src="work/kapkrete-1.jpg" data-alt="KapKrete: Home page" aria-label="Show Home page"><img src="work/kapkrete-1.jpg" alt="" loading="lazy"></button><button type="button" class="th" data-p="p3" data-src="work/kapkrete-2.jpg" data-alt="KapKrete: Driveway overlays page" aria-label="Show Driveway overlays page"><img src="work/kapkrete-2.jpg" alt="" loading="lazy"></button><button type="button" class="th" data-p="p3" data-src="work/kapkrete-3.jpg" data-alt="KapKrete: Colour library" aria-label="Show Colour library"><img src="work/kapkrete-3.jpg" alt="" loading="lazy"></button><button type="button" class="th" data-p="p3" data-src="work/kapkrete-4.jpg" data-alt="KapKrete: Why KapKrete section" aria-label="Show Why KapKrete section"><img src="work/kapkrete-4.jpg" alt="" loading="lazy"></button></div>
+<h3>KapKrete</h3>
+<p class="kind">Concrete overlay franchise</p>
+<p>Website, product colour library and brochure for a surface solutions brand.</p>
+</article>
+</div>
+<div class="ads">
+<div class="adhead"><h3>2026 video ads</h3><p>Fully completed in-house, from first idea, to animation, to final cut.</p></div>
+<div class="vids"><a class="vid" href="https://youtu.be/XkpU88B7JYo" target="_blank" rel="noopener">
+<span class="vframe" aria-hidden="true"><img class="vthumb" src="https://i.ytimg.com/vi/XkpU88B7JYo/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><svg class="play" viewBox="0 0 80 80"><circle cx="40" cy="40" r="38" fill="#F4F6FB"/><path d="M33 26 L56 40 L33 54 Z" fill="#0A1630"/></svg><svg class="vmark"><use href="#ll"/></svg></span>
+<span class="vtxt"><b>2026 video ad 1</b><small>Watch on YouTube</small></span>
+</a><a class="vid" href="https://youtu.be/YX0X-X8z9Cw" target="_blank" rel="noopener">
+<span class="vframe" aria-hidden="true"><img class="vthumb" src="https://i.ytimg.com/vi/YX0X-X8z9Cw/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><svg class="play" viewBox="0 0 80 80"><circle cx="40" cy="40" r="38" fill="#F4F6FB"/><path d="M33 26 L56 40 L33 54 Z" fill="#0A1630"/></svg><svg class="vmark"><use href="#ll"/></svg></span>
+<span class="vtxt"><b>2026 video ad 2</b><small>Watch on YouTube</small></span>
+</a></div>
+</div>
+<div class="ads imgads">
+<div class="adhead"><h3>2026 image ads</h3><p>Just a few examples from this year's campaigns. Static social ads, each built to match the client's own brand.</p>
+<div class="cctl"><button type="button" class="cbtn" id="prev" aria-label="Previous ad"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span class="ccount" id="ccount" aria-live="polite">1 / 5</span><button type="button" class="cbtn" id="next" aria-label="Next ad"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</div>
+<div class="car" id="car" tabindex="0" aria-label="2026 image ads, use arrow keys to browse"><figure class="slide" id="ad1"><div class="sbox"><img src="work/ad-kapkrete-driveway.jpg" alt="KapKrete ad: Driveway install" width="1200" height="628" loading="lazy"></div><figcaption><b>KapKrete</b> · Driveway install</figcaption></figure><figure class="slide" id="ad2"><div class="sbox"><img src="work/ad-kapkrete-makeover.jpg" alt="KapKrete ad: Concrete makeover" width="1200" height="628" loading="lazy"></div><figcaption><b>KapKrete</b> · Concrete makeover</figcaption></figure><figure class="slide" id="ad3"><div class="sbox"><img src="work/ad-kapkrete-pool.jpg" alt="KapKrete ad: Pool deck install" width="1080" height="1080" loading="lazy"></div><figcaption><b>KapKrete</b> · Pool deck install</figcaption></figure><figure class="slide" id="ad4"><div class="sbox"><img src="work/ad-redekop-mav.jpg" alt="Redekop ad: MAV Straw Chopper" width="1080" height="1080" loading="lazy"></div><figcaption><b>Redekop</b> · MAV Straw Chopper</figcaption></figure><figure class="slide" id="ad5"><div class="sbox"><img src="work/ad-redekop-scu.jpg" alt="Redekop ad: Seed Control Unit" width="1080" height="1080" loading="lazy"></div><figcaption><b>Redekop</b> · Seed Control Unit</figcaption></figure></div>
+</div>
+</div>
+</section>
+
+<section class="band results" id="case">
 <div class="wrap case">
 <div>
-<p class="casetitle">2026 Case Study</p>
+<div class="casehead"><p class="casetitle">2026 Case Study</p><span class="clogo"><img src="work/kapkrete-logo.png" alt="KapKrete Surface Solutions" width="142" height="60"></span></div>
 <h2>Same lead volume, a third less spend</h2>
-<p class="lead">A home-improvement company with six locations in Western Canada and Ontario brought me in to take over its digital advertising from an agency. I rebuilt the campaigns city by city, refreshed the creative and moved budget every week toward what was working, then launched them in a brand-new market.</p>
+<p class="lead">KapKrete Surface Solutions, a concrete overlay franchise with six locations in Western Canada and Ontario, brought us in to take over its digital advertising from an agency. We rebuilt the campaigns city by city, refreshed the creative and moved budget every week toward what was working, then launched them in a brand-new market.</p>
 </div>
 <div class="figs">
 <div class="fig1"><b><span class="neg">−</span>45%</b><span>cost per lead over six months</span></div>
@@ -293,7 +393,7 @@ nav ul{display:none}
 <p class="say">Its that<br>simple.</p>
 <ul>
 <li>You tell us who your customer is.</li>
-<li>I get your business in front of them.</li>
+<li>We get your business in front of them.</li>
 <li>You hear from people who were already looking.</li>
 <li>You see exactly what every dollar did.</li>
 </ul>
@@ -304,10 +404,10 @@ nav ul{display:none}
 <div class="wrap">
 <div>
 <h2>Let's find out what your leads should cost</h2>
-<p class="lead">Tell us a little about your business and I'll come back with a free review of your current advertising.</p>
+<p class="lead">Tell us a little about your business and we'll come back with a free review of your current advertising.</p>
 <div class="reach">
-<a href="https://www.instagram.com/lynk.us/"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#BDB6FF" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="22" height="22" rx="7"/><circle cx="14" cy="14" r="5"/><circle cx="20.5" cy="7.5" r="1.3" fill="#BDB6FF" stroke="none"/></svg><span>@lynk.us<small>Send me a DM on Instagram</small></span></a>
-<a href="mailto:hello@lynkus.ca"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#BDB6FF" stroke-width="2.2" aria-hidden="true"><rect x="3" y="6" width="22" height="16" rx="3"/><path d="M4 8l10 7 10-7"/></svg><span>hello@lynkus.ca<small>Sample address, replace with yours</small></span></a>
+<a href="https://www.instagram.com/lynk.us/"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#A9C4FF" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="22" height="22" rx="7"/><circle cx="14" cy="14" r="5"/><circle cx="20.5" cy="7.5" r="1.3" fill="#A9C4FF" stroke="none"/></svg><span>@lynk.us<small>Send us a DM on Instagram</small></span></a>
+<a href="mailto:hello@lynkus.ca"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#A9C4FF" stroke-width="2.2" aria-hidden="true"><rect x="3" y="6" width="22" height="16" rx="3"/><path d="M4 8l10 7 10-7"/></svg><span>hello@lynkus.ca<small>Sample address, replace with yours</small></span></a>
 </div>
 </div>
 <form id="f" novalidate>
@@ -336,13 +436,23 @@ nav ul{display:none}
 
 <script>
 {
-document.querySelectorAll('[data-port]').forEach(b=>b.addEventListener('click',()=>{const m=document.getElementById('fm');m.value='Hi Ben, could you send me your '+b.dataset.port+' portfolio?';setTimeout(()=>document.getElementById('fn').focus({preventScroll:true}),400)}));
+{const car=document.getElementById('car'),pv=document.getElementById('prev'),nx=document.getElementById('next'),ct=document.getElementById('ccount'),n=car.children.length;
+const idx=()=>Math.round(car.scrollLeft/car.clientWidth);
+const go=i=>{i=Math.max(0,Math.min(n-1,i));car.scrollTo({left:i*car.clientWidth})};
+const upd=()=>{const i=idx();ct.textContent=(i+1)+' / '+n;pv.disabled=i===0;nx.disabled=i===n-1};
+pv.addEventListener('click',()=>go(idx()-1));nx.addEventListener('click',()=>go(idx()+1));
+car.addEventListener('scroll',()=>requestAnimationFrame(upd));
+car.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(idx()+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(idx()-1)}});
+upd()}
+document.querySelectorAll('.vid').forEach(a=>a.addEventListener('click',e=>{const id=a.href.split('/').pop().split('?')[0];const f=a.querySelector('.vframe');if(!f||!id)return;e.preventDefault();const i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';i.title='Video ad';i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0';f.innerHTML='';f.appendChild(i)},{once:true}));
+document.querySelectorAll('.th').forEach(b=>b.addEventListener('click',()=>{const im=document.getElementById(b.dataset.p);im.src=b.dataset.src;im.alt=b.dataset.alt;b.parentNode.querySelectorAll('.th').forEach(x=>x.classList.toggle('on',x===b))}));
+document.querySelectorAll('[data-port]').forEach(b=>b.addEventListener('click',()=>{const m=document.getElementById('fm');m.value='Hi, could you send me your '+b.dataset.port+' portfolio?';setTimeout(()=>document.getElementById('fn').focus({preventScroll:true}),400)}));
 const f=document.getElementById('f'),done=document.getElementById('done');
 f.addEventListener('submit',e=>{
 e.preventDefault();
 const n=f.elements.name.value.trim(),em=f.elements.email.value.trim();
 if(!n||!/^\S+@\S+\.\S+$/.test(em)){done.textContent='Please add your name and a valid email.';done.classList.add('on');return}
-done.textContent='Thanks, '+n+'. This form is a preview and is not connected yet, so please also send me a DM on Instagram at @lynk.us.';
+done.textContent='Thanks, '+n+'. This form is a preview and is not connected yet, so please also send us a DM on Instagram at @lynk.us.';
 done.classList.add('on');
 });
 }
